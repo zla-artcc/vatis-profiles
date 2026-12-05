@@ -1,7 +1,7 @@
 {
   "name": "ZLA Real D-ATIS",
   "updateUrl": "https://github.com/ZLA-ARTCC/vatis-profiles/releases/latest/download/vATIS-Profile-D-ATIS.json",
-  "updateSerial": 2026110700,
+  "updateSerial": 2026120500,
   "stations": [
     {
       "ordinal": 1,
@@ -17116,7 +17116,7 @@
         {
           "id": "b9e9fd9e-cb2b-45b9-8498-dca515aedbca",
           "name": "SOUTH (16)",
-          "airportConditions": "LDG AND DEPG RWY 16 L/R . TAXILANE A1 CLSD . .",
+          "airportConditions": "LDG AND DEPG RWY 16 L/R . TAXILANE A1 DECOMISSIONED. .",
           "notams": "",
           "template": "[FACILITY] ATIS INFO [ATIS_CODE] [OBS_TIME]. [FULL_WX_STRING]. [ARPT_COND] [NOTAMS] [CLOSING]",
           "externalGenerator": {
@@ -17132,7 +17132,7 @@
         {
           "id": "33ddc6f1-907e-451d-907c-5f850091f5c5",
           "name": "NORTH (34)",
-          "airportConditions": "LNDG AND DEPG RWY 34 L/R.",
+          "airportConditions": "LNDG AND DEPG RWY 34 L/R . TAXILANE A1 DECOMISSIONED. .",
           "notams": "",
           "template": "[FACILITY] ATIS INFO [ATIS_CODE] [OBS_TIME]. [FULL_WX_STRING]. [ARPT_COND] [NOTAMS] [CLOSING]",
           "externalGenerator": {
@@ -17228,7 +17228,7 @@
           "enabled": false
         },
         {
-          "text": "VISUAL APCHS IN USE.",
+          "text": "VISUAL APCH IN USE.",
           "ordinal": 3,
           "enabled": false
         },

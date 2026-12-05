@@ -2,7 +2,7 @@
   "name": "SCT Area 5",
   "id": "68965966-02d4-49c4-a66f-673a1dbd3201",
   "updateUrl": "https://github.com/ZLA-ARTCC/vatis-profiles/releases/latest/download/vATIS-Profile-SCT-5.json",
-  "updateSerial": 2026110700,
+  "updateSerial": 2026120500,
   "stations": [
     {
       "ordinal": 99,
